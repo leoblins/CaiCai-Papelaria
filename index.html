@@ -1,0 +1,38 @@
+<!doctype html>
+<html lang="pt-br">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width,initial-scale=1" />
+  <title>Papelaria Criativa</title>
+  <!-- CSS global -->
+  <link rel="stylesheet" href="assets/global.css" />
+  <!-- CSS de cada seção -->
+  <link rel="stylesheet" href="header/header.css" />
+  <link rel="stylesheet" href="carousel/carousel.css" />
+  <link rel="stylesheet" href="quem-somos/quem-somos.css" />
+  <link rel="stylesheet" href="produtos/produtos.css" />
+  <link rel="stylesheet" href="contato/contato.css" />
+  <link rel="stylesheet" href="footer/footer.css" />
+</head>
+<body>
+  <div id="header"></div>
+  <main>
+    <section id="carousel"></section>
+    <section id="quem-somos"></section>
+    <section id="produtos"></section>
+    <section id="contato"></section>
+  </main>
+  <div id="footer"></div>
+
+  <script src="assets/loader.js"></script>
+  <script>
+    // Carrega cada seção (HTML) na página
+    loadSection('#header', 'header/header.html');
+    loadSection('#carousel', 'carousel/carousel.html');
+    loadSection('#quem-somos', 'quem-somos/quem-somos.html');
+    loadSection('#produtos', 'produtos/produtos.html');
+    loadSection('#contato', 'contato/contato.html');
+    loadSection('#footer', 'footer/footer.html');
+  </script>
+</body>
+</html>

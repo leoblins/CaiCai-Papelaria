@@ -1,0 +1,5 @@
+.carousel { display: grid; grid-auto-flow: column; grid-auto-columns: 90%; gap: 12px; overflow-x: auto; scroll-snap-type: x mandatory; padding-bottom: 6px; }
+.slide { height: 180px; border-radius: 16px; padding: 16px; display: grid; place-items: center; scroll-snap-align: start; }
+.slide h3 { margin: 0; font-size: 24px; }
+.slide p { margin: 6px 0 0; color: var(--muted); }
+@media (min-width: 900px) { .carousel { grid-auto-columns: calc((1100px - 32px) * 1); } }

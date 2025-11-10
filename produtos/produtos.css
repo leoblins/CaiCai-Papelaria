@@ -1,0 +1,4 @@
+.product { text-align: center; display: grid; gap: 8px; }
+.product .emoji { font-size: 32px; }
+.product .title { font-weight: 800; }
+.product .price { color: var(--brand); font-weight: 800; }
